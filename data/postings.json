@@ -1,0 +1,26 @@
+{
+  "edu_ops": {
+    "company": "에듀컴퍼니",
+    "role": "교육 운영 담당자",
+    "tagline": "정부지원 교육사업 운영을 숫자로 관리해 본 지원자",
+    "keywords": ["교육 운영", "HRD", "엑셀", "고객사 커뮤니케이션"],
+    "bullet_order": ["education", "data", "outreach", "screening"],
+    "cases": ["screening", "automation"],
+    "cover_letter": [
+      ["지원동기", "교육 운영 인턴으로 일하며 고객사마다 필요한 교육이 다르다는 것을 가까이서 봤습니다. 이 경험을 본업으로 이어가고 싶어 지원했습니다."],
+      ["입사 후 계획", "운영 절차와 정산 기준부터 정확히 익히고, 반복되는 집계는 도구로 줄이겠습니다."]
+    ]
+  },
+  "ax_ops": {
+    "company": "커머스컴퍼니",
+    "role": "업무 자동화(AX) 담당자",
+    "tagline": "반복 업무를 AI로 바꾸고, 결과를 원자료와 다시 맞춰 보는 지원자",
+    "keywords": ["업무 자동화", "SQL", "Python", "Claude", "데이터 정합성"],
+    "bullet_order": ["automation", "data", "screening"],
+    "cases": ["automation", "screening"],
+    "cover_letter": [
+      ["지원동기", "매주 반복되던 집계를 직접 자동화해 보며, 운영 현장의 수작업을 줄이는 일을 본업으로 하고 싶어졌습니다."],
+      ["입사 후 계획", "현장의 불편을 먼저 기록하고, 자동화한 결과는 원자료와 맞춰 본 뒤에 배포하겠습니다."]
+    ]
+  }
+}
