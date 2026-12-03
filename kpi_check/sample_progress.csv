@@ -1,0 +1,10 @@
+company,stage,status,updated_at
+A산업,roadmap_submitted,active,2026-11-02
+A산업,center_approved,active,2026-11-09
+B테크,roadmap_submitted,active,2026-11-03
+B테크,center_approved,cancelled,2026-11-10
+C정밀,roadmap_submitted,active,2026-11-04
+C정밀,center_approved,active,2026-11-11
+C정밀,final_approved,active,2026-11-18
+D물산,roadmap_submitted,dropped,2026-11-05
+E푸드,roadmap_submitted,active,2026-11-12
